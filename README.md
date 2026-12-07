@@ -25,11 +25,11 @@
 
 ### 明日方舟
 
-![明日方舟名片](./assets/arknights-card.png?v=8228)
+![明日方舟名片](./assets/arknights-card.png?v=8229)
 
 ### 明日方舟：终末地
 
-![终末地名片](./assets/endfield-card.png?v=8228)
+![终末地名片](./assets/endfield-card.png?v=8229)
 
 <details>
 <summary>关于这些数据的来源</summary>
